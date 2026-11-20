@@ -1,5 +1,8 @@
 %% -- Esercitazione 3 -- %%
-% - Esercizio 2 - %
+%  --   Esercizio 2   --  %
+%  --   Allegato 2a   --  %
+%  -- Giovanni Ancora --  %
+%  -- Matric.: 391457 --  %
 
 % -- Pulizia del workspace --
 clear; clc; close all;
@@ -43,10 +46,10 @@ xPunti = puntiDati(1, :);
 yPunti = puntiDati(2, :);
 numPunti = numel(xPunti);
 
-differenzeDivise = diffDivise(xPunti, yPunti)
+differenzeDivise = diffDivise(xPunti, yPunti) % Funzione definita nell'allegato 2b
 
 % Interpolazione di sesto grado
-coefficientiNewtonCompleto = differenzeDivise(1, :);
+coefficientiNewtonCompleto = differenzeDivise(1, :); % Funzione definita nell'allegato 2b
 polNewtonCompletoSym = sym(0);
 termineNewton = sym(1);
 

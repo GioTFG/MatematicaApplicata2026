@@ -1,5 +1,8 @@
 %% -- Esercitazione 3 -- %%
-%% - Esercizio 1: Funzione lagrangePols(xNodi) - %%
+%  --   Esercizio 1   --  %
+%  --   Allegato 1b   --  %
+%  -- Giovanni Ancora --  %
+%  -- Matric.: 391457 --  %
 
 % Dati i punti nodali in ingresso (xNodi), 
 % restitisce un array con i singoli polinomi della base Lagrangiana.

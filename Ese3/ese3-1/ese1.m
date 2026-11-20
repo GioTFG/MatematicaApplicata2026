@@ -1,5 +1,9 @@
 %% -- Esercitazione 3 -- %%
-%% - Esercizio 1 - %%
+%  --   Esercizio 1   --  %
+%  --   Allegato 1a   --  %
+%  -- Giovanni Ancora --  %
+%  -- Matric.: 391457 --  %
+
 
 %-- Pulizia Workspace
 clear; clc; close all;
@@ -24,7 +28,7 @@ yNodi = domF(2,1):hy:domF(2,2);
 fprintf("-- BASE PER X --\n");
 xBaseLagrange = lagrangePols(xNodi, true);  % True a entrambi per stampare i polinomi trovati
 fprintf("-- BASE PER Y --\n");
-yBaseLagrange = lagrangePols(yNodi, true);
+yBaseLagrange = lagrangePols(yNodi, true);  % lagrangePols() definita in allegato 1b
 
 %- Valori della funzione sui punti nodali
 % (Per il calcolo del polinomio interpolatore)

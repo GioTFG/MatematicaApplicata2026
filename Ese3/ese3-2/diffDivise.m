@@ -1,5 +1,8 @@
 %% -- Esercitazione 3 -- %%
-% - Esercizio 2: Creazione delle tabelle delle differenze divise - %
+%  --   Esercizio 2   --  %
+%  --   Allegato 2b   --  %
+%  -- Giovanni Ancora --  %
+%  -- Matric.: 391457 --  %
 
 function [tabella] = diffDivise(x, y)    
 % Calcola la tabella delle differenze divise.
